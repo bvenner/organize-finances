@@ -1,0 +1,6 @@
+.env
+*.json
+.Rhistory
+.Rproj.user/
+*.csv
+*.xlsx
